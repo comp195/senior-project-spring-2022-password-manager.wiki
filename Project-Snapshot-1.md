@@ -1,4 +1,4 @@
-# Identify completed activities\
+# Identify completed activities
 The tasks that were completed include:
 - Spend some time reading through TKinter documentation
 - Create the basic design of the program
@@ -7,9 +7,9 @@ The tasks that were completed include:
 -  Create a separate Main Panel and Edit Entry Panel
 - Create a way for user to open a specific file
 - Files read into program (no encryption)
-# List activities behind schedule\
+# List activities behind schedule
 While there are uncompleted tasks, there are no tasks behind schedule as the frontend development is scheduled to continue into next week.
-# Specify tasks to be completed for next snapshot\
+# Specify tasks to be completed for next snapshot
 The tasks need to completed:
 - All entries in File are displayed in app
 - Files can be saved
