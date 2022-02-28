@@ -11,6 +11,6 @@ The tasks that were completed include:
 As of current, there are no tasks behind schedule as the frontend development is scheduled to continue into next week.
 # Specify tasks to be completed for next snapshot\
 The tasks need to completed:
-- All entries in File are displayed
+- All entries in File are displayed in app
 - Files can be saved
 # List challenges, concerns, blockers impeding the project from moving forward
