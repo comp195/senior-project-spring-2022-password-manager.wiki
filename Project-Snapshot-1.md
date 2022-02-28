@@ -8,7 +8,7 @@ The tasks that were completed include:
 - Create a way for user to open a specific file
 - Files read into program (no encryption)
 # List activities behind schedule
-While there are uncompleted tasks, there are no tasks behind schedule as the front-end development is scheduled to continue into next week.
+While there are uncompleted tasks, there are no tasks behind schedule as the front-end development is scheduled to continue into the next snapshot.
 # Specify tasks to be completed for next snapshot
 The tasks that need to be completed:
 - All entries in File are displayed in app
