@@ -8,12 +8,12 @@ The tasks that were completed include:
 - Create a way for user to open a specific file
 - Files read into program (no encryption)
 # List activities behind schedule
-While there are uncompleted tasks, there are no tasks behind schedule as the frontend development is scheduled to continue into next week.
+While there are uncompleted tasks, there are no tasks behind schedule as the front-end development is scheduled to continue into next week.
 # Specify tasks to be completed for next snapshot
-The tasks need to completed:
+The tasks that need to be completed:
 - All entries in File are displayed in app
 - Files can be saved
 # List challenges, concerns, blockers impeding the project from moving forward
-- Lack of familiarity with the libraries does stifle development a bit, but reading through documentation will be ongoing.
+- Lack of familiarity with the libraries does stifle development a bit but reading through documentation will be ongoing.
 # Project Plan
 ![image](https://user-images.githubusercontent.com/48334359/155920099-f20e1cda-2eb1-4302-ac53-b3270bb48074.png)
