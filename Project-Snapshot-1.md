@@ -14,3 +14,6 @@ The tasks need to completed:
 - All entries in File are displayed in app
 - Files can be saved
 # List challenges, concerns, blockers impeding the project from moving forward
+
+# Project Plan
+![image](https://user-images.githubusercontent.com/48334359/155920099-f20e1cda-2eb1-4302-ac53-b3270bb48074.png)
