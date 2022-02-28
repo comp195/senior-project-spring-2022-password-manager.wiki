@@ -16,4 +16,4 @@ The tasks that need to be completed:
 # List challenges, concerns, blockers impeding the project from moving forward
 - Lack of familiarity with the libraries does stifle development a bit but reading through documentation will be ongoing.
 # Project Plan
-![COMP195 Project Snapshot 1 Gantt Chart](https://user-images.githubusercontent.com/48334359/155921920-d6af655b-4405-4d28-ad19-ae49a1a3d0ef.png)
+![COMP195 Project Snapshot 1 Gantt Chart](https://user-images.githubusercontent.com/48334359/155922176-083af6bf-fb54-49c5-8ede-f6bafb640e68.png)
