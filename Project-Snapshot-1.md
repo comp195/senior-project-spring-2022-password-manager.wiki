@@ -4,7 +4,7 @@ The tasks that were completed include:
 - Create the basic design of the program
 - Implement a button
 - Implement an entry box
--  Create a separate Main Panel and Edit Entry Panel
+- Create a separate Main Panel and Edit Entry Panel
 - Create a way for user to open a specific file
 - Files read into program (no encryption)
 # List activities behind schedule
