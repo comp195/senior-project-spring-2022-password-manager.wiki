@@ -7,9 +7,10 @@ The tasks that were completed include:
 
 # List Activities Behind Schedule
 - Add Confirmation if there are unsaved changes
+- The original plan was to start on encryption before this snapshot, however that has been moved into next snapshot.
 
 # Specify Tasks to be Completed for Next Snapshot
-- Adding confirmation of closing program if there is unsaved changes
+- Adding confirmation of closing program if there are unsaved changes
 - Adding support for cryptography
 - Adding a required password to unencrypt the file
 
