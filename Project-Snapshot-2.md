@@ -1,9 +1,9 @@
 # Identify Completed Activities
 The tasks that were completed include:
-- [x] Add a Hide/Unhide Button to Edit Panel
-- [x] When User goes to the Edit Panel, populate panel with account's pertinent information
-- [x] Add a Saving Functionality
-- [x] Add Scrolling Functionality to the Main Panel
+- Add a Hide/Unhide Button to Edit Panel
+- When User goes to the Edit Panel, populate panel with account's pertinent information
+- Add a Saving Functionality
+- Add Scrolling Functionality to the Main Panel
 
 # List Activities Behind Schedule
 - Add Confirmation if there are unsaved changes
