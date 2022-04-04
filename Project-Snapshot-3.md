@@ -1,7 +1,8 @@
 # Identify Completed Activities
 The tasks that were completed include:
 - User Interface Redesign
- - Includes Addition of Create a File, Create New Entry, and Abort Changes Button
+- Includes Addition of Create a File, Create New Entry, and Abort Changes Button
+- Indication of What File is Being Accessed
 - Allowed the Creation of New Files
 - Implemented the Ability to Create New Entries in a File
 - Allowed the User to Abort Changes
