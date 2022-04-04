@@ -13,7 +13,7 @@ The tasks that were completed include:
 
 # Specify Tasks to be Completed for Next Snapshot
 - Adding confirmation of closing program if there are unsaved changes
-- 
+- Bug Testing
 
 # List Challenges, Concerns, Blockers Impeding the Project from Moving Forward
 TKinter's various implementation details, including the fact that all visual elements have individually configured properties, can introduce a lot of difficulty in debugging if the user interface doesn't act as intended.
