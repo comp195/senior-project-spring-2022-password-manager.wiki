@@ -12,8 +12,7 @@ The tasks that were completed include:
 - Ongoing Bug Testing and Subsequent Resolution
 
 # List Challenges, Concerns, Blockers Impeding the Project from Moving Forward
-TKinter's various implementation details, including the fact that all visual elements have individually configured properties, can introduce a lot of difficulty in debugging if the user interface doesn't act as intended.
-Additionally, difficulty in testing the program may mean that some bugs go unnoticed.
+I've learned the difficulty of testing the program, especially with all the combinations of the states the program can be in. This is especially the case with the user manipulating files, as the user could move the file while the program is running or close the file dialog while picking. This introduces issues with bug discovery, but I've tried to address it.
 
 # Project Plan
-![Project Plan](https://user-images.githubusercontent.com/48334359/161468749-554ce074-d580-43d9-aa03-f3f9eec99a9e.png)
+![Snapshot 4 Gantt Chart](https://user-images.githubusercontent.com/48334359/163767263-d500e142-dec5-447b-a587-a427930150a8.png)
