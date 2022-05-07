@@ -2,7 +2,7 @@
 The tasks that were completed include:
 - Adding Confirmation Window for changes that were unsaved when creating a new file
 - Resolving various bugs related to as many features as discovered, includes but not limited to:
-* Fixing bugs that would result in a loss of data
+" > "
 
 # List Activities Behind Schedule
 - N / A
