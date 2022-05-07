@@ -1,11 +1,11 @@
 # Identify Completed Activities
 The tasks that were completed include:
 - Adding Confirmation Window for changes that were unsaved when creating a new file
-- Resolving various bugs related to as many features as discovered, includes but not limited to:
-" > "
+- Resolving various bugs related to as many features as discovered, mostly related to bugs that would result in a loss of unsaved data
+
 
 # List Activities Behind Schedule
-- N / A
+- Buttons to reorder entries went uncompleted, as it resulted in a visual bug that was undiagnosable.
 
 # Specify Tasks to be Completed for Next Snapshot
 - N / A
